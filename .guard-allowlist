@@ -16,7 +16,6 @@
 # use. This changes nothing about what is matched at scan time.
 
 # --- Parent-brand attribution: copyright + package docs ---------------------
-BRAND_NAME :: ^LICENSE:3$ :: Rens[e]i
 BRAND_NAME :: ^widget/capability_chip\.go:18$ :: Rens[e]i
 BRAND_NAME :: ^widget/doc\.go:2$ :: Rens[e]i
 BRAND_NAME :: ^widget/notification/doc\.go:2$ :: Rens[e]i
